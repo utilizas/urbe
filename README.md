@@ -114,14 +114,11 @@ as a "Cite this repository" widget in the sidebar. A DOI will be
 minted on the first Zenodo release and added to this README at
 that point.
 
-A working citation in author-date form, prior to the DOI:
-
-> Moreno, M. (2026). *Overrun: A Resident's Report on a City
-> Past Its Limits.* Civic Darwinism, Vol. I. [https://doi.org/10.5281/zenodo.19533278](https://doi.org/10.5281/zenodo.19533278) · 
-
-Read online: <https://urbe-ten.vercel.app/>
+A working citation in author-date form:
 
 > Moreno-Muñoz, M. (2026). *Overrun: A resident's report on a city past its limits* (Civic Darwinism, Vol. 1). Zenodo. https://doi.org/10.5281/zenodo.19533278
+
+Read online: <https://urbe-ten.vercel.app/>
 
 ```bibtex
 @book{morenomunoz2026overrun,
