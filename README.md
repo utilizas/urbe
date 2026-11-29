@@ -135,6 +135,21 @@ Read online: <https://urbe-ten.vercel.app/>
 }
 ```
 
+
+---
+
+## Method
+
+The text was composed between early 2025 and spring 2026 as a
+collaboration between a human author and a large language model,
+under a working brief and tonal rules established before any
+chapter was drafted. The conditions of production are documented
+in [`note-on-method.qmd`](./note-on-method.qmd) and rendered at
+the end of the volume; they are recorded not as a disclaimer but
+as a methodological fact, on the principle that withholding them
+would be inconsistent with the analytical standards the volume
+has tried to maintain elsewhere.
+
 ---
 
 ## Licence
@@ -153,17 +168,3 @@ are subject to the same licence as the text they accompany.
 The terms permit translations, critical editions and academic
 adaptations under the same licence; they do not permit commercial
 reuse without explicit permission.
-
----
-
-## Method
-
-The text was composed between early 2025 and spring 2026 as a
-collaboration between a human author and a large language model,
-under a working brief and tonal rules established before any
-chapter was drafted. The conditions of production are documented
-in [`note-on-method.qmd`](./note-on-method.qmd) and rendered at
-the end of the volume; they are recorded not as a disclaimer but
-as a methodological fact, on the principle that withholding them
-would be inconsistent with the analytical standards the volume
-has tried to maintain elsewhere.
