@@ -118,8 +118,9 @@ A working citation in author-date form:
 
 > Moreno-Muñoz, M. (2026). *Overrun: A resident's report on a city past its limits* (Civic Darwinism, Vol. 1). Zenodo. https://doi.org/10.5281/zenodo.19533278
 
-Read online: <https://urbe-ten.vercel.app/>
+Read online: <https://urbe-ten.vercel.app/>  
 
+  
 ```bibtex
 @book{morenomunoz2026overrun,
   author    = {Moreno-Mu{\~n}oz, Miguel},
