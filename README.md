@@ -1,11 +1,22 @@
 # Overrun
 
-## A Resident's Report on a City Past Its Limits**  
+## A Resident's Report on a City Past Its Limits
 *Civic Darwinism, Volume I*
+
+**Miguel Moreno-Muñoz** · University of Granada  
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--0746--9587-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0746-9587)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-8b3a2a.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Quarto](https://img.shields.io/badge/built%20with-Quarto-blue)](https://quarto.org/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19533278.svg)](https://doi.org/10.5281/zenodo.19533278)
+
+<details>
+<summary><strong>View cover</strong></summary>
+<br>
+<p align="center">
+  <img src="00-cover.png" alt="Cover of Overrun: a watercolour view through an open apartment door onto a narrow street of shuttered shopfronts fitted with key lockboxes and QR codes, where a lone figure pulls a wheeled suitcase" width="60%">
+</p>
+</details>
 
 A hybrid analytical-satirical essay examining urban habitability
 degradation through five civic perspectives — residence, commuting,
